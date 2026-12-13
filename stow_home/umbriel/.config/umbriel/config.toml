@@ -196,7 +196,7 @@ numlock_toggle = true
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
 [input.focus]
-follows_mouse = true
+follows_mouse = "always"
 # hover_raises = false # Hover focuses only; clicks and keybinds raise.
 
 # Confine touch input to one display.
@@ -267,13 +267,15 @@ follows_mouse = true
 "Mod+Shift+I" = "window-move-or-output-up"
 "Mod+Shift+L" = "window-move-or-output-right"
 
-"Mod+X" = "workspace-switch 1 --output HDMI-A-1"
-"Mod+C" = "workspace-switch 1 --output DP-3"
-"Mod+V" = "workspace-switch 1 --output DP-1"
+# Focus specific monitor's first workspace
+"Mod+X" = "workspace-switch --index 1 --output HDMI-A-1"
+"Mod+C" = "workspace-switch --index 1 --output DP-3"
+"Mod+V" = "workspace-switch --index 1 --output DP-1"
 
-"Mod+Shift+X" = "window-move-to-workspace 1 --output HDMI-A-1"
-"Mod+Shift+C" = "window-move-to-workspace 1 --output DP-3"
-"Mod+Shift+V" = "window-move-to-workspace 1 --output DP-1"
+# Move window to specific monitor's first workspace
+"Mod+Shift+X" = "window-move-to-workspace --index 1 --output HDMI-A-1"
+"Mod+Shift+C" = "window-move-to-workspace --index 1 --output DP-3"
+"Mod+Shift+V" = "window-move-to-workspace --index 1 --output DP-1"
 
 "Mod+F1" = "window-focus-next"
 "Mod+Shift+Left" = "column-move-left"
@@ -312,32 +314,32 @@ follows_mouse = true
 # "Mod+Ctrl+Page_Down" = "workspace-move-to-output-next"
 # "Mod+Ctrl+Page_Up" = "workspace-move-to-output-previous"
 # "Mod+Ctrl+W" = "workspace-move-to-output current WEB --output DP-1"
-"Mod+A" = "workspace-switch 1"
-"Mod+S" = "workspace-switch 2"
-"Mod+D" = "workspace-switch 3"
+"Mod+A" = "workspace-switch --index 1"
+"Mod+S" = "workspace-switch --index 2"
+"Mod+D" = "workspace-switch --index 3"
 
-"Mod+Shift+A" = "window-move-to-workspace 1"
-"Mod+Shift+S" = "window-move-to-workspace 2"
-"Mod+Shift+D" = "window-move-to-workspace 3"
+"Mod+Shift+A" = "window-move-to-workspace --index 1"
+"Mod+Shift+S" = "window-move-to-workspace --index 2"
+"Mod+Shift+D" = "window-move-to-workspace --index 3"
 
 #"Mod+1" = "workspace-switch 1"
 #"Mod+2" = "workspace-switch 2"
 #"Mod+3" = "workspace-switch 3"
-"Mod+4" = "workspace-switch 4"
-"Mod+5" = "workspace-switch 5"
-"Mod+6" = "workspace-switch 6"
-"Mod+7" = "workspace-switch 7"
-"Mod+8" = "workspace-switch 8"
-"Mod+9" = "workspace-switch 9"
-"Mod+Shift+1" = "window-move-to-workspace 1"
-"Mod+Shift+2" = "window-move-to-workspace 2"
-"Mod+Shift+3" = "window-move-to-workspace 3"
-"Mod+Shift+4" = "window-move-to-workspace 4"
-"Mod+Shift+5" = "window-move-to-workspace 5"
-"Mod+Shift+6" = "window-move-to-workspace 6"
-"Mod+Shift+7" = "window-move-to-workspace 7"
-"Mod+Shift+8" = "window-move-to-workspace 8"
-"Mod+Shift+9" = "window-move-to-workspace 9"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"
 
 # Scratchpad
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }

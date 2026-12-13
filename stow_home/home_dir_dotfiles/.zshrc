@@ -45,3 +45,8 @@ esac
 # pnpm end
 
 alias hx='helix'
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/isac/.lmstudio/bin"
+# End of LM Studio CLI section
+
