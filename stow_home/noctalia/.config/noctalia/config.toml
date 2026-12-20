@@ -1,54 +1,42 @@
 [accessibility]
-ui_scale = 1.2500000111758709
+ui_scale = 1.250000011175871
 
-[bar.default]
-end = [
-    "tray",
-    "clipboard",
-    "notifications",
-    "notes",
-    "spacer_2",
-    "group:g2",
-    "group:g3",
-    "group:g1",
-    "control-center",
-    "spacer_3",
-    "session"
-]
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g1"
+members = [ "network" ]
+opacity = 1.0
+padding = 6.0
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g1"
-    members = [ "network", "network_rx" ]
-    opacity = 1.0
-    padding = 6.0
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g2"
+members = [ "media", "volume" ]
+opacity = 1.0
+padding = 6.0
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g2"
-    members = [ "media", "volume" ]
-    opacity = 1.0
-    padding = 6.0
+[[bar.default.capsule_group]]
+accordion = false
+accordion_direction = "end"
+border = "tertiary_container"
+border_width = 1.0
+enabled = true
+fill = "surface_container"
+id = "g3"
+members = [ "cpu", "ram", "temp" ]
+opacity = 1.0
+padding = 6.0
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "tertiary_container"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g3"
-    members = [ "cpu", "ram", "temp" ]
-    opacity = 1.0
-    padding = 6.0
+[brightness]
+enable_ddcutil = true
 
 [calendar]
 
@@ -58,18 +46,10 @@ show_week_numbers = true
 [desktop_widgets]
 schema_version = 2
 widget_order = [
-    "desktop-widget-0000000000000001",
     "desktop-widget-0000000000000002",
-    "desktop-widget-0000000000000003",
-    "desktop-widget-0000000000000004",
     "desktop-widget-0000000000000005",
     "desktop-widget-0000000000000006",
-    "desktop-widget-0000000000000007",
-    "desktop-widget-0000000000000008",
-    "desktop-widget-000000000000000a",
-    "desktop-widget-000000000000000b",
-    "desktop-widget-000000000000000c",
-    "desktop-widget-000000000000000d"
+    "desktop-widget-0000000000000007"
 ]
 
     [desktop_widgets.grid]
@@ -77,187 +57,79 @@ widget_order = [
     major_interval = 4
     visible = true
 
-    [desktop_widgets.widget.desktop-widget-0000000000000001]
-    box_height = 256.0
-    box_width = 384.0
-    cx = 896.0
-    cy = 336.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "clock"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
-        clock_style = "digital"
-        format = "{:%H:%M}\\n{:%Y-%m-%d}"
-
     [desktop_widgets.widget.desktop-widget-0000000000000002]
-    box_height = 512.0
-    box_width = 832.0
-    cx = 1568.0
-    cy = 400.0
-    output = "HDMI-A-1"
+    box_height = 576.0
+    box_width = 576.0
+    cx = 352.0
+    cy = 1072.0
+    output = "DP-3"
     placement_height = 1440.0
     placement_width = 2560.0
-    rotation = 0.0
+    rotation = -0.0
     type = "calendar"
 
         [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
         background = true
         font_family = "CommitMono Nerd Font"
+        show_events = false
         show_events_location = false
         show_week_numbers = true
 
-    [desktop_widgets.widget.desktop-widget-0000000000000003]
-    box_height = 192.0
+    [desktop_widgets.widget.desktop-widget-0000000000000005]
+    box_height = 320.0
     box_width = 320.0
-    cx = 544.0
-    cy = 752.0
-    output = "HDMI-A-1"
+    cx = 224.0
+    cy = 496.0
+    output = "DP-3"
     placement_height = 1440.0
     placement_width = 2560.0
     rotation = 0.0
-    type = "sysmon"
+    type = "weather"
 
-        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
-        stat = "cpu_usage"
-        stat2 = "cpu_temp"
+        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
+        color = "on_surface"
+        device = "output"
+        forecast_days = 4
+        show_forecast = true
 
-    [desktop_widgets.widget.desktop-widget-0000000000000004]
-    box_height = 496.0
-    box_width = 384.0
-    cx = 2240.0
-    cy = 400.0
+    [desktop_widgets.widget.desktop-widget-0000000000000006]
+    box_height = 320.0
+    box_width = 320.0
+    cx = 224.0
+    cy = 496.0
     output = "HDMI-A-1"
     placement_height = 1440.0
     placement_width = 2560.0
     rotation = 0.0
     type = "weather"
 
-        [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
-        forecast_days = 5
+        [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
+        color = "on_surface"
+        device = "output"
+        forecast_days = 4
         show_forecast = true
 
-    [desktop_widgets.widget.desktop-widget-0000000000000005]
-    box_height = 160.0
-    box_width = 320.0
-    cx = 1568.0
-    cy = 928.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "volume"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
-        device = "output"
-
-    [desktop_widgets.widget.desktop-widget-0000000000000006]
-    box_height = 160.0
-    box_width = 320.0
-    cx = 1568.0
-    cy = 1120.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "volume"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
-        device = "input"
-
     [desktop_widgets.widget.desktop-widget-0000000000000007]
-    box_height = 192.0
-    box_width = 320.0
-    cx = 544.0
-    cy = 1264.0
+    box_height = 576.0
+    box_width = 576.0
+    cx = 352.0
+    cy = 1072.0
     output = "HDMI-A-1"
     placement_height = 1440.0
     placement_width = 2560.0
-    rotation = 0.0
-    type = "sysmon"
+    rotation = -0.0
+    type = "calendar"
 
         [desktop_widgets.widget.desktop-widget-0000000000000007.settings]
-        display = "graph"
-        gauge_layout = "horizontal"
-        stat = "ram_pct"
-        stat2 = "swap_pct"
+        background = true
+        font_family = "CommitMono Nerd Font"
+        show_events = false
+        show_events_location = false
+        show_week_numbers = true
 
-    [desktop_widgets.widget.desktop-widget-0000000000000008]
-    box_height = 192.0
-    box_width = 320.0
-    cx = 544.0
-    cy = 1008.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "sysmon"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000008.settings]
-        stat = "gpu_usage"
-        stat2 = "gpu_temp"
-
-    [desktop_widgets.widget.desktop-widget-000000000000000a]
-    box_height = 96.0
-    box_width = 192.0
-    cx = 224.0
-    cy = 1008.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = -0.0
-    type = "label"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000a.settings]
-        opacity = 1.0
-        title = "GPU"
-
-    [desktop_widgets.widget.desktop-widget-000000000000000b]
-    box_height = 96.0
-    box_width = 192.0
-    cx = 224.0
-    cy = 752.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = -0.0
-    type = "label"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
-        opacity = 1.0
-        title = "CPU"
-
-    [desktop_widgets.widget.desktop-widget-000000000000000c]
-    box_height = 96.0
-    box_width = 192.0
-    cx = 224.0
-    cy = 1264.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = -0.0
-    type = "label"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000c.settings]
-        opacity = 1.0
-        title = "MEM"
-
-    [desktop_widgets.widget.desktop-widget-000000000000000d]
-    box_height = 192.0
-    box_width = 320.0
-    cx = 928.0
-    cy = 1008.0
-    output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "sysmon"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000d.settings]
-        stat = "gpu_vram"
-        stat2 = "gpu_vram_used"
+[location]
+latitude = 27.76
+longitude = -15.59
 
 [lockscreen_widgets]
 enabled = false
@@ -266,7 +138,8 @@ widget_order = [
     "lockscreen-login-box@HDMI-A-1",
     "lockscreen-login-box@DP-1",
     "lockscreen-login-box@DP-2",
-    "lockscreen-login-box@DP-3"
+    "lockscreen-login-box@DP-3",
+    "lockscreen-login-box@WL-1"
 ]
 
     [lockscreen_widgets.grid]
@@ -297,6 +170,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -325,6 +199,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -353,6 +228,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -381,10 +257,46 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 632.0
+    cy = 1204.0
+    output = "WL-1"
+    placement_height = 1386.0
+    placement_width = 1264.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[nightlight]
+enabled = true
+force = false
+temperature_day = 4000
+temperature_night = 3800
 
 [plugins]
 enabled = [ "noctalia/notes" ]
@@ -394,30 +306,33 @@ font_family = "CommitMono Nerd Font"
 
 [theme]
 builtin = "Catppuccin"
-community_palette = "Catppuccin Mocha Green"
+community_palette = "ADW"
+custom_palette = "ModusVivendiTinted"
 mode = "dark"
 source = "builtin"
-wallpaper_scheme = "soft"
+wallpaper_scheme = "m3-content"
 
 [wallpaper.default]
-path = "/home/isac/Pictures/Backgrounds/84.jpg"
+path = "/home/isac/Pictures/Backgrounds/wallhaven-9dqg9d.png"
 
 [wallpaper.last]
-path = "/home/isac/Pictures/Backgrounds/84.jpg"
+path = "/home/isac/Pictures/Backgrounds/wallhaven-9dqg9d.png"
 
 [wallpaper.monitors.DP-1]
-path = "/home/isac/Pictures/Backgrounds/84.jpg"
+path = "/home/isac/Pictures/Backgrounds/wallhaven-9dqg9d.png"
 
 [wallpaper.monitors.DP-2]
-path = "/home/isac/Pictures/Backgrounds/84.jpg"
+path = "/home/isac/Pictures/Backgrounds/wallhaven-9dqg9d.png"
 
 [wallpaper.monitors.DP-3]
-path = "/home/isac/Pictures/Backgrounds/84.jpg"
+path = "/home/isac/Pictures/Backgrounds/wallhaven-9dqg9d.png"
 
 [wallpaper.monitors.HDMI-A-1]
-path = "/home/isac/Pictures/Backgrounds/84.jpg"
+path = "/home/isac/Pictures/Backgrounds/wallhaven-9dqg9d.png"
 
 [[wallpaper.favorite]]
+builtin_palette = "Catppuccin"
+palette_source = "builtin"
 path = "/home/isac/Pictures/Backgrounds/85.jpg"
 
 [[wallpaper.favorite]]
@@ -426,11 +341,15 @@ palette_source = "builtin"
 path = "/home/isac/Pictures/Backgrounds/84.jpg"
 theme_mode = "dark"
 
-[[wallpaper.favorite]]
-path = "/home/isac/Pictures/Backgrounds/60.jpeg"
-
-[[wallpaper.favorite]]
-path = "/home/isac/Pictures/Backgrounds/59.jpg"
+[widget.clock]
+capsule = true
+capsule_fill = "primary_container"
+capsule_padding = 10
+capsule_radius = 5
+font_scale = 1.05
+font_weight = 700
+format = "{:%Y-%m-%d} - {:%H:%M}"
+scale = 1.1
 
 [widget.notes]
 type = "noctalia/notes:notes"
@@ -440,4 +359,3 @@ type = "spacer"
 
 [widget.spacer_3]
 type = "spacer"
-

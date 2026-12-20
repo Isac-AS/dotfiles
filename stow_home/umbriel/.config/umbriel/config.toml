@@ -217,6 +217,8 @@ follows_mouse = "always"
 "Mod+E" = { action = "spawn kitty", repeat = false }
 "Mod+B" = { action = "spawn emacs", repeat = false }
 "Mod+Z" = { action = "spawn zen-browser", repeat = false }
+"Mod+W" = { action = "spawn luciole", repeat = false }
+
 
 "Mod+G" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
