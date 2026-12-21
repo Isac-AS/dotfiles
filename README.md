@@ -14,7 +14,13 @@ mkdir -p "$HOME/.config" "$HOME/Pictures"
 
 Back up or merge any existing config that Stow reports as a conflict, then run the preview again. The script works from any directory; in Emacs you can run it by absolute path with `M-x compile`.
 
-The Noctalia config uses absolute wallpaper paths under `/home/isac/Pictures/Backgrounds`. Adjust those paths if your home directory differs. Review the monitor names and layout in the Umbriel and Noctalia configs on a different machine.
+The Noctalia config uses absolute wallpaper paths under `/home/isac/Pictures/Backgrounds`. Adjust those paths if your home directory differs. Review the monitor names and layout in the Noctalia config on a different machine.
+
+### Umbriel monitors
+
+Umbriel uses its default output setup if `~/.config/umbriel/monitors.local.toml` is absent. After running Stow, use `umbriel outputs` in the session to find the connectors and modes, then add any machine-specific `[output.*]` tables to that local file. Run `umbriel config validate` to check your edits. Git ignores the local monitor file when the config directory is linked into this checkout.
+
+The shared keybindings in `config.toml` still have shortcuts that target `HDMI-A-1`, `DP-3`, and `DP-1`. Review those bindings if the other machine uses different connectors.
 
 ## Set up separately
 

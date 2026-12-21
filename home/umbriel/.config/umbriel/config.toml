@@ -10,13 +10,14 @@
 # ==============================================================================
 # Includes
 
-# Optional split configuration
+# Configuration includes
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
 files = []
 
+# Put machine-specific [output.*] tables in monitors.local.toml beside this file.
 [include.optional]
-files = []
+files = ["monitors.local.toml"]
 
 # ==============================================================================
 # General
@@ -59,52 +60,6 @@ autostart = ["noctalia"]
 #
 # [screencast]
 # disable_dynamic_confirmation = true
-
-# ==============================================================================
-# Outputs
-# Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
-# https://docs.noctalia.dev/umbriel/outputs/
-#
-
-
-[output.HDMI-A-1]
-mode = "2560x1440@75"
-position = [-2560, 0]
-scale = 1
-vrr = "disabled"
-#hdr = "off"
-#sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
-
-
-[output.DP-3]
-mode = "2560x1440@165"
-position = [0, 0]
-scale = 1
-vrr = "disabled"
-focus_at_startup = true
-#hdr = "auto"
-#sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
-
-
-[output.DP-1]
-mode = "2560x1440@75"
-position = [2560, 0]
-scale = 1
-vrr = "disabled"
-#hdr = "auto"
-#sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
-
-
-[output.DP-2]
-mode = "2560x1440@75"
-position = [0, -1440]
-scale = 1
-vrr = "disabled"
-#hdr = "auto"
-#sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
-
-
-
 
 # ==============================================================================
 # Appearance
