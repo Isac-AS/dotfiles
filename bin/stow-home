@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+
+case "$#:${1-}" in
+    0:|1:--dry-run) set -- --simulate ;;
+    1:--apply) set -- ;;
+    *) printf 'Usage: %s [--dry-run | --apply]\n' "$0" >&2; exit 2 ;;
+esac
+
+repo=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd -P)
+: "${HOME:?Set HOME to the intended Stow target}"
+
+for parent in "$HOME/.config" "$HOME/Pictures"; do
+    if [ ! -d "$parent" ]; then
+        printf 'Create the target directory first: %s\n' "$parent" >&2
+        exit 1
+    fi
+done
+
+exec stow --dir="$repo/home" --target="$HOME" --verbose \
+    "$@" --stow fish kitty noctalia umbriel wallpapers
