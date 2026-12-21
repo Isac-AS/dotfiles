@@ -1,40 +1,6 @@
 [accessibility]
 ui_scale = 1.250000011175871
 
-[[bar.default.capsule_group]]
-accordion = false
-accordion_direction = "end"
-border_width = 1.0
-enabled = true
-fill = "surface_container"
-id = "g1"
-members = [ "network" ]
-opacity = 1.0
-padding = 6.0
-
-[[bar.default.capsule_group]]
-accordion = false
-accordion_direction = "end"
-border_width = 1.0
-enabled = true
-fill = "surface_container"
-id = "g2"
-members = [ "media", "volume" ]
-opacity = 1.0
-padding = 6.0
-
-[[bar.default.capsule_group]]
-accordion = false
-accordion_direction = "end"
-border = "tertiary_container"
-border_width = 1.0
-enabled = true
-fill = "surface_container"
-id = "g3"
-members = [ "cpu", "ram", "temp" ]
-opacity = 1.0
-padding = 6.0
-
 [brightness]
 enable_ddcutil = true
 
@@ -340,16 +306,6 @@ builtin_palette = "Catppuccin"
 palette_source = "builtin"
 path = "/home/isac/Pictures/Backgrounds/84.jpg"
 theme_mode = "dark"
-
-[widget.clock]
-capsule = true
-capsule_fill = "primary_container"
-capsule_padding = 10
-capsule_radius = 5
-font_scale = 1.05
-font_weight = 700
-format = "{:%Y-%m-%d} - {:%H:%M}"
-scale = 1.1
 
 [widget.notes]
 type = "noctalia/notes:notes"

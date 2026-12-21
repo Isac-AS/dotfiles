@@ -16,6 +16,8 @@ Back up or merge any existing config that Stow reports as a conflict, then run t
 
 The Noctalia config uses absolute wallpaper paths under `/home/isac/Pictures/Backgrounds`. Adjust those paths if your home directory differs. Review the monitor names and layout in the Noctalia config on a different machine.
 
+The Noctalia bar is defined in `home/noctalia/.config/noctalia/custom.toml`. If you already customized the bar in Noctalia Settings, review the corresponding overrides in `~/.local/state/noctalia/settings.toml`; that file takes precedence. Run `noctalia msg config-reload` to reload after editing.
+
 ### Umbriel monitors
 
 Umbriel uses its default output setup if `~/.config/umbriel/monitors.local.toml` is absent. After running Stow, use `umbriel outputs` in the session to find the connectors and modes, then add any machine-specific `[output.*]` tables to that local file. Run `umbriel config validate` to check your edits. Git ignores the local monitor file when the config directory is linked into this checkout.

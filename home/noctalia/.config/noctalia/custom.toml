@@ -12,9 +12,45 @@ force = false
 temperature_day = 4000
 temperature_night = 3800
 
-[widget.clock]
-format = "{:%H:%M} | {:%Y-%m-%d}"
+[bar.default]
+position = "top"
+thickness = 36
+margin_edge = 8
+margin_ends = 18
+radius = 10
+concave_edge_corners = false
+background_opacity = 0.88
+compositor_blur = true
+border = "#374258"
+border_width = 1.0
+padding = 14
+widget_spacing = 10
+capsule_group = []
+start = ["workspaces"]
+center = ["clock"]
+end = ["tray", "notifications", "volume", "brightness", "control-center", "launcher"]
 
+[widget.clock]
+format = "{:%H:%M}"
+tooltip_format = "{:%A, %-d %B %Y}"
+color = "#b4d2ff"
+font_weight = 700
+font_scale = 1.05
+capsule = true
+capsule_fill = "#26364e"
+capsule_radius = 7
+capsule_padding = 10
+
+[widget.workspaces]
+style = "minimal"
+label_source = "id"
+show_labels = true
+
+[widget.volume]
+peek = true
+
+[widget.brightness]
+peek = true
 #sudo pacman -S ddcutil
 #sudo usermod -aG i2c $USER
 # log out and back in for the group to apply
