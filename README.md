@@ -33,7 +33,7 @@ The shared keybindings in `config.toml` still have shortcuts that target `HDMI-A
 ## Set up separately
 
 - Emacs: use the `emacs-config` checkout and point `~/.emacs.d` at its `.emacs.d` directory.
-- Luciole and Zen Browser: install separately; there is no Stow package for either.
+- Luciole and Zen Browser: install separately. The `umbriel` Stow package selects Luciole for portal-based Open and Save dialogs, with GTK as the fallback. After changing the picker, run `systemctl --user restart xdg-desktop-portal.service` and reopen the browser.
 - Noctalia Greeter: see [greetd setup](extra/greetd.md).
 
 Previous desktop setups and configs are available in Git history.
