@@ -28,7 +28,11 @@ widget_spacing = 10
 capsule_group = []
 start = ["workspaces"]
 center = ["clock"]
-end = ["tray", "notifications", "volume", "brightness", "control-center", "launcher"]
+end = [
+    "expand-spacer", "media", "expand-spacer",
+    "tray", "notifications", "volume", "brightness", "nightlight",
+    "launcher", "control-center", "wallpaper", "date", "spacer_4", "session",
+]
 
 [widget.clock]
 format = "{:%H:%M}"
@@ -45,6 +49,19 @@ capsule_padding = 10
 style = "minimal"
 label_source = "id"
 show_labels = true
+
+[widget.expand-spacer]
+type = "spacer"
+expand = true
+
+[widget.media]
+art_size = 20
+hide_artist = true
+hide_when_no_media = true
+peek = false
+
+[widget.spacer_4]
+type = "spacer"
 
 [widget.volume]
 peek = true

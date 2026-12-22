@@ -2,6 +2,12 @@
 
 My Arch Linux desktop runs Umbriel, Noctalia, Kitty, and Fish. The `home/` directory contains one GNU Stow package for each of those apps, plus `wallpapers` for `~/Pictures/Backgrounds`.
 
+## Screenshots
+
+![Umbriel desktop with the floating Noctalia bar, weather, and calendar](desktop-1.png)
+
+![Umbriel desktop with Emacs open over the wallpaper](desktop-2.png)
+
 ## Set up the home config
 
 Install GNU Stow and the apps above. Fish uses `zoxide`.
