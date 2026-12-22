@@ -56,9 +56,3 @@ Then [link the home config](../README.md#set-up-the-home-config) and
   and terminal workflows. Follow the upstream Linux instructions and
   sign in to a provider.
 
-## Optional AUR apps
-
-- `vesktop`: Discord client with Vencord.
-- `vial-appimage` or `via-bin`: keyboard configuration, depending on the
-  firmware your keyboard uses.
-- `freefem`: finite-element simulations.
