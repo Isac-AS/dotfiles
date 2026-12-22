@@ -10,7 +10,7 @@ My Arch Linux desktop runs Umbriel, Noctalia, Kitty, and Fish. The `home/` direc
 
 ## Set up the home config
 
-Install GNU Stow and the apps above. Fish uses `zoxide`.
+Install the [Arch desktop packages](extra/packages.md) before linking the dotfiles.
 
 ```sh
 mkdir -p "$HOME/.config" "$HOME/Pictures"
